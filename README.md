@@ -2,25 +2,6 @@
 
 A full-featured wedding planning web application with client and admin dashboards.
 
-## Project structure (includes images)
-
-This folder includes image assets used in the project:
-
-- **`assets/images/`** – About section image (e.g. `OIP.jpeg`) and other site images.
-- **`assets/github_img/`** – Final output screenshots for documentation:
-  - `landing.jpeg` – Landing page
-  - `client-register.jpeg` – Client registration
-  - `client-dashbaord.jpeg` – Client dashboard
-  - `book-service.jpeg` – Book a service
-  - `my bookings.jpeg` – My bookings
-  - `login-admin.jpeg` – Admin login
-  - `admin-dashbaord.jpeg` – Admin dashboard
-  - `admin profile.jpeg` – Admin profile
-  - `client management.jpeg` – Client management
-  - `Services management.jpeg` – Services management
-  - `bookings management.jpeg` – Bookings management
-  - `analytics.jpeg` – Reports / analytics
-
 ## Setup
 
 1. **XAMPP**: Ensure Apache and MySQL are running.
